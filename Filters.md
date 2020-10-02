@@ -5,6 +5,7 @@
 
 # Armor
 (Always the types, the character can use // Mage=cloth; Demonhunter=leather; etc.)
+
 *Head
 *Shoulder
 *Back
