@@ -1,3 +1,5 @@
+Thanks to flow0284 for putting this together.
+
 # Quality
 * Uncommon(green)
 *Rare(blue)
