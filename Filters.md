@@ -57,6 +57,6 @@ Needs adjustment with Shadowlands
 
 # Miscellaneous
 * Requires Level
-* Requires Profession
+* Requires Profession (example [here](https://www.wowhead.com/item=168692/abyssal-gearspun-goggles))
 * Non-set items
-* Crafted by a profession (example [here](https://www.wowhead.com/item=168692/abyssal-gearspun-goggles))
+* Crafted by a profession
