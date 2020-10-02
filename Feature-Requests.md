@@ -1,1 +1,3 @@
-* Pets, mounts toys and recipes
+* To include tracking pets, mounts, toys and recipes too.
+
+* More filters, by weapon type, item slot and if a profession is needed.
