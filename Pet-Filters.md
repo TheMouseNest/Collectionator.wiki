@@ -1,3 +1,5 @@
+Thanks to flow0284 for putting this together.
+
 # Quality
 * Common (white)
 * Uncommon (green)
