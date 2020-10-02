@@ -6,17 +6,17 @@
 # Armor
 (Always the types, the character can use // Mage=cloth; Demonhunter=leather; etc.)
 
-*Head
-*Shoulder
-*Back
-*Chest
-*Shirts
-*Wrist
-*Hands
-*Waist
-*Legs
-*Feet
-*Shields(Only available if character can use it)
+* Head
+* Shoulder
+* Back
+* Chest
+* Shirts
+* Wrist
+* Hands
+* Waist
+* Legs
+* Feet
+* Shields(Only available if character can use it)
 * Off - hand Frills(Only available if character can use it)
 
 # Weapons
