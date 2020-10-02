@@ -1,9 +1,9 @@
 Thanks to flow0284 for putting this together.
 
 # Quality
-* Uncommon(green)
-*Rare(blue)
-*Epic(purple)
+* Uncommon (green)
+* Rare (blue)
+* Epic (purple)
 
 # Armor
 (Always the types, the character can use // Mage=cloth; Demonhunter=leather; etc.)
@@ -59,4 +59,4 @@ Needs adjustment with Shadowlands
 * Requires Level
 * Requires Profession
 * Non-set items
-* Crafted by a profession
+* Crafted by a profession (example [here](https://www.wowhead.com/item=168692/abyssal-gearspun-goggles))
