@@ -1,4 +1,6 @@
-Only those not collected.
+Thanks to flow0284 for putting this together.
+
+Only include mounts not collected.
 
 # Quality
 * Rare (blue)
