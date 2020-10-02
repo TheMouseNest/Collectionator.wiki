@@ -1,3 +1,3 @@
 Welcome to the Collectionator wiki!
 
-See [here](Feature-Requests)
+We keep track of [feature requests](Feature-Requests).
