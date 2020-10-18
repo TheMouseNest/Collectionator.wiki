@@ -1,12 +1,12 @@
 Thanks to flow0284 for putting this together.
 
-# Quality
+# Quality (DONE)
 * Common (white)
 * Uncommon (green)
 * Rare (blue)
 * Epic (purple)
 
-# Pet Species
+# Pet Species (DONE)
 * Aquatic
 * Beats
 * Critter
@@ -22,12 +22,12 @@ Thanks to flow0284 for putting this together.
 * Not Collected
 * 1-2/3 collected
 
-# Pet level
+# Pet level (DONE)
 * 1-10
 * 11-15
 * 16-20
 * 21-24
 * 25
 
-# Miscellaneous
+# Miscellaneous (mostly DONE)
 * Crafted by a Profession
