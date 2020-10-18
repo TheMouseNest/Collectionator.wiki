@@ -1,6 +1,6 @@
 Thanks to flow0284 for putting this together.
 
-# Quality
+# Quality (DONE)
 * Uncommon (green)
 * Rare (blue)
 * Epic (purple)
@@ -21,7 +21,7 @@ Thanks to flow0284 for putting this together.
 * Shields(Only available if character can use it)
 * Off - hand Frills(Only available if character can use it)
 
-# Weapons
+# Weapons (DONE)
 ## One-Handed
 * One - Handed Axes(Only available if character can use it)
 * One - Handed Maces(Only available if character can use it)
@@ -44,7 +44,7 @@ Thanks to flow0284 for putting this together.
 * Fishing Poles
 * Miscellaneous
 
-# Level
+# Level (DONE)
 Needs adjustment with Shadowlands
 * Level 1-60
 * Level 61-70
@@ -56,7 +56,7 @@ Needs adjustment with Shadowlands
 * Level 111-120
 
 # Miscellaneous
-* Requires Level
+* Requires Level (DONE)
 * Requires Profession (example [here](https://www.wowhead.com/item=168692/abyssal-gearspun-goggles))
 * Non-set items
 * Crafted by a profession
