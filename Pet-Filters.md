@@ -19,7 +19,7 @@ Thanks to flow0284 for putting this together.
 * Undead
 
 # Collecting status
-* Not Collected
+* Not Collected (DONE)
 * 1-2/3 collected
 
 # Pet level (DONE)
