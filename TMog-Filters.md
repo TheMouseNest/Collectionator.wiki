@@ -5,7 +5,7 @@ Thanks to flow0284 for putting this together.
 * Rare (blue)
 * Epic (purple)
 
-# Armor
+# Armor (DONE)
 (Always the types, the character can use // Mage=cloth; Demonhunter=leather; etc.)
 
 * Head
